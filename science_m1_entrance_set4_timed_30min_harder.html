@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>วิทยาศาสตร์ พิชิตสอบเข้า ม.1 — ชุดที่ 4</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700;800;900&display=swap');
+*{box-sizing:border-box}
+body{margin:0;font-family:'Sarabun',sans-serif;color:#f8fbff;min-height:100vh;overflow-x:hidden;background:radial-gradient(circle at 10% 12%,#fb718555,transparent 25%),radial-gradient(circle at 88% 18%,#22d3ee55,transparent 28%),radial-gradient(circle at 50% 100%,#facc1550,transparent 35%),linear-gradient(135deg,#020617,#111827 52%,#1e1b4b)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.32;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:32px 32px;animation:star 20s linear infinite}
+@keyframes star{to{transform:translateY(32px)}}
+.wrap{width:min(1020px,94vw);margin:auto;padding:24px 0 42px;position:relative;z-index:1}
+.card{background:linear-gradient(180deg,#ffffff1c,#ffffff0a);border:1px solid #ffffff2d;border-radius:30px;padding:28px;box-shadow:0 26px 80px #0009,inset 0 1px 0 #fff2;backdrop-filter:blur(12px)}
+.logo{display:inline-flex;gap:10px;align-items:center;padding:8px 16px;border-radius:999px;background:#38bdf833;border:1px solid #7dd3fc66;font-weight:900;color:#e0fbff}
+h1{font-size:clamp(31px,5vw,58px);margin:18px 0 10px;line-height:1.12;text-shadow:0 0 28px #38bdf8aa}
+.subtitle{font-size:clamp(18px,2.2vw,24px);color:#dbeafe;line-height:1.55}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:20px 0}
+.rule{background:#020617aa;border:1px solid #67e8f966;border-radius:18px;padding:14px;font-weight:800;text-align:center}
+input{width:100%;padding:18px 20px;border-radius:18px;border:2px solid #67e8f9;background:#020617cc;color:#fff;font-size:22px;outline:none;margin:14px 0}
+button{border:0;border-radius:18px;padding:15px 22px;font-family:inherit;font-size:19px;font-weight:900;cursor:pointer;color:#06121f;background:linear-gradient(135deg,#fde047,#38bdf8);box-shadow:0 10px 0 #075985,0 18px 34px #0007;transition:.12s transform,.12s box-shadow}
+button:hover{transform:translateY(-2px)}button:active{transform:translateY(6px);box-shadow:0 4px 0 #075985,0 8px 16px #0006}button:disabled{opacity:.45;cursor:not-allowed;filter:grayscale(.4);transform:none!important;box-shadow:none!important}
+.secondary{background:linear-gradient(135deg,#e0e7ff,#c084fc);box-shadow:0 10px 0 #6d28d9,0 18px 34px #0007}
+.hidden{display:none!important}
+.topbar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
+.pill{padding:10px 15px;border-radius:999px;background:#020617bb;border:1px solid #60a5fa66;font-weight:900}
+.timer{font-size:clamp(20px,3vw,30px);color:#fde047;text-shadow:0 0 18px #facc15aa}
+.timer.danger{color:#fb7185;animation:pulse .7s infinite}
+@keyframes pulse{50%{transform:scale(1.04)}}
+.progress{height:14px;background:#020617;border-radius:99px;overflow:hidden;border:1px solid #38bdf855;margin:14px 0}
+.bar{height:100%;width:0%;background:linear-gradient(90deg,#22c55e,#fde047,#38bdf8);transition:.25s}
+.qbox{font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.45;margin:16px 0 18px}
+.options{display:grid;gap:14px}
+.opt{width:100%;text-align:left;color:#f8fbff;background:linear-gradient(90deg,#0f172acc,#1e293bcc);border:2px solid #60a5fa55;box-shadow:none;border-radius:20px;padding:17px 18px;font-size:clamp(18px,2.2vw,23px);font-weight:800}
+.opt:hover{border-color:#fde047;background:#172554}.opt.selected{background:linear-gradient(90deg,#facc15,#38bdf8);color:#06121f;border-color:#fff}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;flex-wrap:wrap}
+.resultScore{font-size:clamp(42px,8vw,88px);font-weight:900;color:#fde047;text-shadow:0 0 30px #facc15aa;text-align:center}
+.pass{text-align:center;font-size:clamp(24px,4vw,42px);font-weight:900;margin:8px 0 20px}
+.review{display:grid;gap:14px;margin-top:20px}
+.reviewItem{background:#020617aa;border:1px solid #ffffff22;border-radius:18px;padding:16px;line-height:1.55}
+.correct{color:#86efac;font-weight:900}.wrong{color:#fca5a5;font-weight:900}.exp{color:#bfdbfe;margin-top:8px}
+.footerBtns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media print{body{background:#fff;color:#000}body:before,.noPrint{display:none!important}.wrap{width:100%;padding:0}.card,.reviewItem{box-shadow:none;border:1px solid #999;background:#fff;color:#000}.exp{color:#000}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section id="start" class="card">
+<div class="logo">⚡ Kru Pai Classroom • Science Entrance</div>
+<h1>วิทยาศาสตร์ พิชิตสอบเข้า ม.1 — ชุดที่ 4</h1>
+<p class="subtitle">ข้อสอบวิทยาศาสตร์ระดับยากขึ้น จำนวน 30 ข้อ<br>โหมดจับเวลา 30 นาที ผ่านเกณฑ์ 80% ต้องได้อย่างน้อย 24/30 🚀<br><b>โหมดกันโกง:</b> ไม่บอกถูก/ผิดระหว่างทำ และปุ่มส่งจะกดได้เมื่อทำครบ 30 ข้อเท่านั้น</p>
+<div class="rules">
+<div class="rule">⏱ เวลา 30 นาที</div><div class="rule">🎯 ผ่าน 80%</div><div class="rule">✅ 24 ข้อขึ้นไป</div><div class="rule">🔒 ส่งได้เมื่อครบ</div>
+</div>
+<input id="studentName" placeholder="พิมพ์ชื่อนักเรียน..." />
+<button onclick="startGame()">เริ่มสอบจับเวลา</button>
+</section>
+
+<section id="quiz" class="card hidden">
+<div class="topbar">
+<div class="pill" id="nameShow">ผู้เล่น: -</div>
+<div class="pill" id="countShow">ข้อ 1/30</div>
+<div class="pill" id="scoreShow">ตอบแล้ว: 0/30</div>
+<div class="pill timer" id="timerShow">30:00</div>
+</div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<div class="qbox" id="question"></div>
+<div class="options" id="options"></div>
+<div class="nav noPrint">
+<button class="secondary" onclick="prevQ()">ย้อนกลับ</button>
+<button onclick="nextQ()">ข้อถัดไป</button>
+<button id="submitBtn" class="secondary" onclick="showResult()" disabled>ส่งข้อสอบได้เมื่อครบ 0/30</button>
+</div>
+<div class="subtitle noPrint" style="font-size:16px;margin-top:14px;color:#fef3c7">🔒 ระบบจะไม่เฉลยระหว่างทำข้อสอบ — ปุ่มส่งข้อสอบจะเปิดเมื่อทำครบ 30 ข้อ</div>
+</section>
+
+<section id="result" class="card hidden">
+<div class="logo">📘 Kru Pai Classroom • Timed Result</div>
+<h1>สรุปผลสอบ ชุดที่ 4</h1>
+<div class="subtitle" id="resultName"></div>
+<div class="subtitle" id="timeUsed"></div>
+<div class="resultScore" id="finalScore"></div>
+<div class="pass" id="passText"></div>
+<div class="footerBtns noPrint">
+<button onclick="window.print()">พิมพ์ / บันทึกเป็น PDF หรือ Word</button>
+<button class="secondary" onclick="restart()">กลับหน้าแรก</button>
+</div>
+<div class="review" id="review"></div>
+</section>
+</div>
+
+<script>
+const questions = [{"q": "นักเรียนทดลองปลูกถั่ว 2 กลุ่ม โดยให้ปริมาณน้ำ ดิน และชนิดเมล็ดเหมือนกัน แต่กลุ่มหนึ่งได้รับแสง อีกกลุ่มอยู่ในที่มืด ตัวแปรต้นคือข้อใด", "opts": ["ปริมาณแสง", "ชนิดของเมล็ดถั่ว", "ปริมาณน้ำ", "ความสูงของต้นถั่ว"], "ans": 0, "exp": "ตัวแปรต้นคือสิ่งที่ผู้ทดลองตั้งใจเปลี่ยน ในที่นี้คือปริมาณแสง"}, {"q": "ในการทดลองวัดอัตราการละลายของน้ำตาลในน้ำร้อนและน้ำเย็น สิ่งใดควรควบคุมให้เท่ากันมากที่สุด", "opts": ["ปริมาณน้ำตาลและปริมาณน้ำ", "สีของแก้ว", "ยี่ห้อช้อน", "สถานที่ตั้งแก้วเท่านั้น"], "ans": 0, "exp": "เพื่อเปรียบเทียบผลของอุณหภูมิ ต้องควบคุมปริมาณน้ำตาลและน้ำให้เท่ากัน"}, {"q": "ถ้าสารผสมประกอบด้วยเกลือ ทราย และผงเหล็ก ควรแยกสารตามลำดับใดจึงเหมาะสมที่สุด", "opts": ["ใช้แม่เหล็ก เติมน้ำกรอง แล้วระเหยแห้ง", "กรอง ใช้แม่เหล็ก แล้วกลั่นลำดับส่วน", "ระเหยแห้ง ใช้แม่เหล็ก แล้วร่อน", "เติมน้ำ ระเหยทันที แล้วกรอง"], "ans": 0, "exp": "ใช้แม่เหล็กแยกเหล็ก เติมน้ำละลายเกลือ กรองทราย แล้วระเหยน้ำเพื่อได้เกลือ"}, {"q": "สารละลาย A เปลี่ยนลิตมัสแดงเป็นน้ำเงิน สารละลาย B เปลี่ยนลิตมัสน้ำเงินเป็นแดง เมื่อนำมาผสมกันอาจเกิดผลใดมากที่สุด", "opts": ["เกิดการทำให้เป็นกลางบางส่วน", "กลายเป็นโลหะทันที", "เกิดแป้งเสมอ", "ไม่มีโอกาสเกิดการเปลี่ยนแปลงใด ๆ"], "ans": 0, "exp": "A เป็นเบส B เป็นกรด เมื่อนำมาผสมกันอาจเกิดปฏิกิริยากรด-เบสและทำให้เป็นกลางบางส่วน"}, {"q": "ข้อใดเป็นหลักฐานที่สนับสนุนว่าเกิดปฏิกิริยาเคมีมากที่สุด", "opts": ["อุณหภูมิเปลี่ยนและเกิดตะกอนใหม่", "น้ำแข็งเปลี่ยนเป็นน้ำ", "แก้วแตกเป็นชิ้นเล็ก", "น้ำตาลละลายจนใส"], "ans": 0, "exp": "การเกิดตะกอนใหม่และการเปลี่ยนแปลงพลังงานเป็นสัญญาณของสารใหม่"}, {"q": "อาหารชนิดหนึ่งทดสอบกับเบเนดิกต์หลังให้ความร้อนแล้วเปลี่ยนเป็นสีส้มแดง แต่ไม่เปลี่ยนสีเมื่อหยดไอโอดีน สรุปได้เหมาะสมที่สุดว่าอาหารนี้มีอะไร", "opts": ["น้ำตาลรีดิวซ์ แต่ไม่มีแป้งมากพอให้ตรวจพบ", "แป้งมาก แต่ไม่มีน้ำตาล", "โปรตีนเท่านั้น", "ไขมันเท่านั้น"], "ans": 0, "exp": "เบเนดิกต์ตรวจน้ำตาลรีดิวซ์ ส่วนไอโอดีนตรวจแป้ง"}, {"q": "ถ้าคนหนึ่งกินอาหารที่มีไขมัน 10 กรัม จะได้รับพลังงานจากไขมันประมาณเท่าใด", "opts": ["90 กิโลแคลอรี", "40 กิโลแคลอรี", "10 กิโลแคลอรี", "400 กิโลแคลอรี"], "ans": 0, "exp": "ไขมันให้พลังงานประมาณ 9 kcal/g ดังนั้น 10 g ให้ 90 kcal"}, {"q": "สารอาหารใดที่ร่างกายมักใช้เป็นพลังงานลำดับแรก และย่อยสุดท้ายได้เป็นกลูโคส", "opts": ["คาร์โบไฮเดรต", "ไขมัน", "โปรตีน", "วิตามิน"], "ans": 0, "exp": "คาร์โบไฮเดรตเป็นแหล่งพลังงานหลัก และย่อยเป็นน้ำตาลโมเลกุลเดี่ยว เช่น กลูโคส"}, {"q": "เด็กที่ขาดโปรตีนเป็นเวลานานมีแนวโน้มเกิดผลใดมากที่สุด", "opts": ["เจริญเติบโตช้าและซ่อมแซมเนื้อเยื่อได้ไม่ดี", "มองเห็นในที่มืดชัดขึ้น", "กระดูกแข็งแรงผิดปกติ", "เลือดมีน้ำตาลเพิ่มขึ้นเสมอ"], "ans": 0, "exp": "โปรตีนจำเป็นต่อการเจริญเติบโตและการซ่อมแซมเนื้อเยื่อ"}, {"q": "ข้อใดจับคู่สารอาหารกับผลผลิตจากการย่อยได้ถูกต้อง", "opts": ["โปรตีน → กรดอะมิโน", "ไขมัน → กลูโคส", "แป้ง → กรดไขมัน", "วิตามิน → กลีเซอรอล"], "ans": 0, "exp": "โปรตีนย่อยได้กรดอะมิโน ไขมันได้กรดไขมันและกลีเซอรอล แป้งได้น้ำตาล"}, {"q": "น้ำดีมีบทบาทสำคัญต่อการย่อยไขมันอย่างไร", "opts": ["ทำให้ไขมันแตกเป็นหยดเล็ก ๆ เพิ่มพื้นที่ให้เอนไซม์ทำงาน", "เปลี่ยนไขมันเป็นโปรตีนโดยตรง", "ย่อยไขมันจนเป็นกรดอะมิโน", "ทำให้แป้งเปลี่ยนเป็นกลูโคส"], "ans": 0, "exp": "น้ำดีไม่ใช่เอนไซม์ แต่ช่วยอิมัลซิไฟไขมันให้แตกเป็นหยดเล็ก ๆ"}, {"q": "ถ้าตับอ่อนสร้างเอนไซม์ไลเปสได้น้อย จะกระทบการย่อยสารอาหารใดมากที่สุด", "opts": ["ไขมัน", "แป้ง", "วิตามินซี", "น้ำ"], "ans": 0, "exp": "ไลเปสเป็นเอนไซม์ที่เกี่ยวข้องกับการย่อยไขมัน"}, {"q": "หลอดเลือดใดโดยทั่วไปมีความดันเลือดสูงที่สุด", "opts": ["หลอดเลือดแดง", "หลอดเลือดดำ", "หลอดเลือดฝอย", "ท่อน้ำเหลือง"], "ans": 0, "exp": "หลอดเลือดแดงรับเลือดจากหัวใจโดยตรง จึงมีความดันสูงกว่า"}, {"q": "ถ้าลิ้นหัวใจปิดไม่สนิท ผลที่เป็นไปได้มากที่สุดคือข้อใด", "opts": ["เลือดอาจไหลย้อน ทำให้การสูบฉีดไม่มีประสิทธิภาพ", "เม็ดเลือดแดงเปลี่ยนเป็นเม็ดเลือดขาว", "เลือดหยุดไหลทั้งหมดทันที", "ปอดไม่ต้องแลกเปลี่ยนแก๊ส"], "ans": 0, "exp": "ลิ้นหัวใจป้องกันเลือดไหลย้อน หากปิดไม่สนิทการไหลเวียนอาจผิดปกติ"}, {"q": "บริเวณใดเกิดการแลกเปลี่ยนแก๊สออกซิเจนและคาร์บอนไดออกไซด์ในปอดมากที่สุด", "opts": ["ถุงลมปอด", "หลอดลมใหญ่", "โพรงจมูก", "กล่องเสียง"], "ans": 0, "exp": "ถุงลมปอดมีผนังบางและมีหลอดเลือดฝอยล้อมรอบ เหมาะต่อการแลกเปลี่ยนแก๊ส"}, {"q": "เมื่อออกกำลังกายหนัก อัตราการหายใจเพิ่มขึ้นเพราะเหตุใด", "opts": ["ร่างกายต้องการออกซิเจนมากขึ้นและต้องกำจัดคาร์บอนไดออกไซด์มากขึ้น", "ร่างกายไม่ต้องการพลังงาน", "หัวใจหยุดทำงานชั่วคราว", "ปอดสร้างน้ำตาลมากขึ้น"], "ans": 0, "exp": "กล้ามเนื้อใช้พลังงานมากขึ้น จึงต้องการออกซิเจนและปล่อยคาร์บอนไดออกไซด์มากขึ้น"}, {"q": "ถ้าปากใบปิดนานเกินไปในเวลากลางวัน จะกระทบการสังเคราะห์ด้วยแสงเพราะเหตุใด", "opts": ["คาร์บอนไดออกไซด์เข้าสู่ใบได้น้อยลง", "น้ำในดินเพิ่มขึ้นทันที", "คลอโรฟิลล์หายไปทั้งหมดทันที", "แสงไม่สามารถถึงใบได้เลย"], "ans": 0, "exp": "ปากใบเป็นช่องทางแลกเปลี่ยนแก๊ส รวมถึงการรับคาร์บอนไดออกไซด์"}, {"q": "การลำเลียงอาหารที่พืชสร้างจากใบไปยังรากและผลเกี่ยวข้องกับเนื้อเยื่อใด", "opts": ["โฟลเอ็ม", "ไซเล็ม", "ปากใบ", "ขนราก"], "ans": 0, "exp": "โฟลเอ็มลำเลียงอาหารจากแหล่งสร้างไปยังส่วนต่าง ๆ ของพืช"}, {"q": "ถ้าผู้ผลิตในระบบนิเวศลดลงอย่างมาก ผลกระทบใดน่าจะเกิดขึ้นเป็นลำดับต่อไป", "opts": ["ผู้บริโภคลำดับแรกมีอาหารลดลง", "ผู้ล่าทุกชนิดเพิ่มขึ้นทันที", "พลังงานในระบบเพิ่มขึ้น", "ไม่มีสิ่งมีชีวิตใดได้รับผลกระทบ"], "ans": 0, "exp": "ผู้ผลิตเป็นฐานของห่วงโซ่อาหาร หากลดลง ผู้บริโภคลำดับแรกจะขาดอาหาร"}, {"q": "ข้อใดเป็นความสัมพันธ์แบบปรสิต", "opts": ["พยาธิในลำไส้คน", "ผึ้งกับดอกไม้", "นกเอี้ยงกับควายแบบได้ประโยชน์ร่วม", "เสือกับกวาง"], "ans": 0, "exp": "ปรสิตได้ประโยชน์ ส่วนเจ้าบ้านเสียประโยชน์ เช่น พยาธิในลำไส้"}, {"q": "วัตถุมีแรง 12 N ไปทางขวา และ 5 N ไปทางซ้าย แรงลัพธ์เป็นเท่าใด", "opts": ["7 N ไปทางขวา", "17 N ไปทางซ้าย", "7 N ไปทางซ้าย", "0 N"], "ans": 0, "exp": "แรงตรงข้ามกันนำมาลบ 12 - 5 = 7 N ทิศไปทางแรงมากกว่า"}, {"q": "ถ้าวัตถุเคลื่อนที่ด้วยความเร็วคงที่เป็นเส้นตรง แรงลัพธ์ที่กระทำต่อวัตถุเป็นอย่างไร", "opts": ["เป็นศูนย์", "เพิ่มขึ้นตลอดเวลา", "มีทิศขึ้นเสมอ", "เท่ากับน้ำหนักเสมอเท่านั้น"], "ans": 0, "exp": "เมื่อความเร็วคงที่และทิศทางไม่เปลี่ยน แรงลัพธ์เป็นศูนย์"}, {"q": "การใช้พื้นเอียงช่วยผ่อนแรงอย่างไร", "opts": ["ลดแรงที่ต้องใช้ แต่เพิ่มระยะทางในการออกแรง", "ทำให้ไม่ต้องใช้แรงเลย", "เพิ่มแรงที่ต้องใช้และลดระยะทาง", "เปลี่ยนมวลของวัตถุให้หายไป"], "ans": 0, "exp": "พื้นเอียงช่วยลดแรงที่ใช้ยกของโดยแลกกับการออกแรงในระยะทางที่ยาวขึ้น"}, {"q": "หลอดไฟสองดวงต่อแบบขนานกับถ่านไฟฉาย ถ้าหลอดหนึ่งขาด อีกหลอดจะเป็นอย่างไร", "opts": ["ยังสว่างได้", "ดับเสมอ", "สว่างมากจนระเบิดเสมอ", "เปลี่ยนเป็นวงจรอนุกรมทันที"], "ans": 0, "exp": "วงจรขนานมีทางเดินกระแสหลายทาง อีกหลอดยังทำงานได้"}, {"q": "ถ้าเสียงมีความถี่สูงขึ้น ผู้ฟังจะรับรู้เสียงอย่างไร", "opts": ["เสียงแหลมขึ้น", "เสียงดังขึ้นเสมอ", "เสียงเบาลงเสมอ", "เสียงเดินทางไม่ได้"], "ans": 0, "exp": "ความถี่เกี่ยวข้องกับระดับเสียง สูงความถี่มากเสียงยิ่งแหลม"}, {"q": "ข้อใดเป็นตัวอย่างการหักเหของแสง", "opts": ["หลอดดูเหมือนหักเมื่ออยู่ในแก้วน้ำ", "เงาของต้นไม้บนพื้น", "ภาพในกระจกเงาราบ", "แสงถูกกระดาษดำดูดกลืน"], "ans": 0, "exp": "แสงเปลี่ยนทิศเมื่อผ่านอากาศสู่น้ำ ทำให้หลอดดูเหมือนหัก"}, {"q": "สุริยุปราคาเกิดขึ้นได้ในช่วงใดของดวงจันทร์", "opts": ["จันทร์ดับ", "จันทร์เพ็ญ", "ข้างขึ้น 8 ค่ำเสมอ", "ข้างแรม 8 ค่ำเสมอ"], "ans": 0, "exp": "สุริยุปราคาเกิดเมื่อดวงจันทร์อยู่ระหว่างโลกกับดวงอาทิตย์ ซึ่งตรงกับช่วงจันทร์ดับ"}, {"q": "หินชนิดหนึ่งมีซากดึกดำบรรพ์อยู่ภายใน มีโอกาสเป็นหินชนิดใดมากที่สุด", "opts": ["หินตะกอน", "หินอัคนีแทรกซอน", "หินอัคนีพุ", "แก้วภูเขาไฟเท่านั้น"], "ans": 0, "exp": "ซากดึกดำบรรพ์มักพบในหินตะกอน เพราะเกิดจากการทับถมเป็นชั้น"}, {"q": "การปลูกหญ้าแฝกช่วยอนุรักษ์ดินได้เพราะเหตุใด", "opts": ["รากช่วยยึดดินและลดการชะล้างพังทลาย", "ทำให้ฝนไม่ตก", "เปลี่ยนดินทรายเป็นโลหะ", "ทำให้ดินไม่มีน้ำเลย"], "ans": 0, "exp": "รากของหญ้าแฝกช่วยยึดดินและลดการพังทลายของดิน"}, {"q": "การพบปลาตายในแหล่งน้ำที่มีสาหร่ายบูมจำนวนมาก อาจสัมพันธ์กับสาเหตุใด", "opts": ["ออกซิเจนละลายน้ำลดลงจากการย่อยสลายซากสาหร่าย", "น้ำมีออกซิเจนมากเกินไปเสมอ", "ปลาได้รับแสงแดดน้อยเกินไปอย่างเดียว", "น้ำเปลี่ยนเป็นกรดทุกกรณีทันที"], "ans": 0, "exp": "สาหร่ายจำนวนมากเมื่อตายและถูกย่อยสลายจะใช้ออกซิเจน ทำให้ออกซิเจนในน้ำลดลง"}];
+let current=0, answers=Array(questions.length).fill(null), student="", timeLeft=30*60, timerId=null, startedAt=0, endedByTime=false;
+let audioCtx;
+function beep(type='click'){
+try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();const now=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();o.connect(g);g.connect(audioCtx.destination);let freq=520,dur=.06;if(type==='next'){freq=720;dur=.08}if(type==='finish'){freq=660;dur=.12}if(type==='warn'){freq=180;dur=.18}o.frequency.setValueAtTime(freq,now);o.frequency.exponentialRampToValueAtTime(freq*1.55,now+dur);g.gain.setValueAtTime(.0001,now);g.gain.exponentialRampToValueAtTime(.20,now+.01);g.gain.exponentialRampToValueAtTime(.0001,now+dur);o.start(now);o.stop(now+dur+.02);if(type==='finish'){setTimeout(()=>beep('next'),130);setTimeout(()=>beep('click'),260)}}catch(e){}
+}
+function fmt(sec){const m=Math.floor(sec/60),s=sec%60;return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function updateSubmitButton(){const btn=document.getElementById('submitBtn');if(!btn)return;const done=answers.filter(a=>a!==null).length;btn.disabled=done<questions.length;btn.textContent=done<questions.length?`ส่งข้อสอบได้เมื่อครบ ${done}/${questions.length}`:'ส่งข้อสอบ / ตรวจคะแนน';}
+function startGame(){student=document.getElementById('studentName').value.trim()||'นักเรียน';document.getElementById('start').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');document.getElementById('nameShow').textContent='ผู้เล่น: '+student;startedAt=Date.now();endedByTime=false;timeLeft=30*60;beep('finish');render();startTimer();}
+function startTimer(){clearInterval(timerId);timerId=setInterval(()=>{timeLeft--;updateTimer();if(timeLeft<=0){endedByTime=true;showResult(true);}},1000);}
+function updateTimer(){const t=document.getElementById('timerShow');t.textContent=fmt(Math.max(0,timeLeft));if(timeLeft<=300)t.classList.add('danger');else t.classList.remove('danger');if(timeLeft>0&&timeLeft<=10)beep('warn');}
+function render(){const q=questions[current];document.getElementById('countShow').textContent=`ข้อ ${current+1}/${questions.length}`;document.getElementById('question').textContent=(current+1)+'. '+q.q;document.getElementById('bar').style.width=(answers.filter(a=>a!==null).length/questions.length*100)+'%';document.getElementById('scoreShow').textContent='ตอบแล้ว: '+answers.filter(a=>a!==null).length+'/'+questions.length;updateSubmitButton();const box=document.getElementById('options');box.innerHTML='';q.opts.forEach((op,i)=>{const btn=document.createElement('button');btn.className='opt'+(answers[current]===i?' selected':'');btn.textContent=(i+1)+') '+op;btn.onclick=()=>{answers[current]=i;beep('click');render();};box.appendChild(btn);});}
+function calcScore(){return answers.reduce((s,a,i)=>s+(a===questions[i].ans?1:0),0)}
+function nextQ(){beep('next');if(current<questions.length-1){current++;render();}else{if(answers.filter(a=>a!==null).length===questions.length){showResult();}else{alert('ยังทำไม่ครบ 30 ข้อจ้า ต้องตอบให้ครบก่อนส่งข้อสอบ');}}}
+function prevQ(){beep('click');if(current>0){current--;render();}}
+function showResult(force=false){if(!force&&answers.filter(a=>a!==null).length<questions.length){alert('ยังทำไม่ครบ 30 ข้อจ้า ต้องตอบให้ครบก่อนส่งข้อสอบ');return;}clearInterval(timerId);beep('finish');document.getElementById('quiz').classList.add('hidden');document.getElementById('result').classList.remove('hidden');const score=calcScore(),percent=Math.round(score/questions.length*100),used=Math.min(30*60,Math.floor((Date.now()-startedAt)/1000));document.getElementById('resultName').textContent='ชื่อนักเรียน: '+student+(endedByTime?' • หมดเวลา':'');document.getElementById('timeUsed').textContent='เวลาที่ใช้: '+fmt(used)+' / 30:00';document.getElementById('finalScore').textContent=score+' / '+questions.length;document.getElementById('passText').innerHTML=score>=24?'🏆 ผ่านเกณฑ์ 80% — สุดยอดมาก!':'🔥 ยังไม่ผ่าน 80% — ต้องได้อย่างน้อย 24 ข้อ';const review=document.getElementById('review');review.innerHTML='';questions.forEach((q,i)=>{const user=answers[i],ok=user===q.ans,div=document.createElement('div');div.className='reviewItem';div.innerHTML=`<div><b>ข้อ ${i+1}.</b> ${q.q}</div><div class="${ok?'correct':'wrong'}">${ok?'✔ ตอบถูก':'✘ ตอบผิด/ยังไม่ได้ตอบ'}</div><div>คำตอบของนักเรียน: ${user===null?'-':(user+1)+') '+q.opts[user]}</div><div class="correct">เฉลย: ${q.ans+1}) ${q.opts[q.ans]}</div><div class="exp">อธิบาย: ${q.exp}</div>`;review.appendChild(div);});}
+function restart(){clearInterval(timerId);beep('click');current=0;answers=Array(questions.length).fill(null);document.getElementById('result').classList.add('hidden');document.getElementById('start').classList.remove('hidden');}
+</script>
+</body>
+</html>
